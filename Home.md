@@ -39,6 +39,3 @@
   ```
 
 [See these on JSFiddle](https://jsfiddle.net/danleech/3n1bqhmd/)
-
-- Featured on the web
-- Showcase
