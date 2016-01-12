@@ -1,5 +1,7 @@
 ## How to use Simple Icons
 
+Here are some possible ways to implement Simple Icons on your site.
+
 -  Copy SVG code into your HTML
 
    ```html
