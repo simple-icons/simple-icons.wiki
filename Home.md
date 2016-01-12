@@ -1,0 +1,3 @@
+- How to use Simple Icons
+- Featured on the web
+- Showcase
